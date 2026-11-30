@@ -5,7 +5,7 @@
   "date_utc": "2026-11-30",
   "active_from_utc": "2026-11-30T08:00:00+00:00",
   "active_until_utc": "2026-12-01T08:00:00+00:00",
-  "generated_at": "2026-11-30T08:05:22+00:00",
+  "generated_at": "2026-11-30T21:22:14+00:00",
   "distance": 6,
   "shortest_path_count": 22,
   "hints": {
@@ -26,20 +26,38 @@
   "all_shortest_paths": [
     [
       "nave",
-      "cave",
-      "came",
-      "come",
-      "comp",
+      "save",
+      "same",
+      "some",
+      "pome",
       "pomp",
       "poop"
     ],
     [
       "nave",
       "cave",
-      "came",
+      "cove",
+      "come",
+      "pome",
+      "pomp",
+      "poop"
+    ],
+    [
+      "nave",
+      "cave",
+      "cove",
       "come",
       "comp",
       "coop",
+      "poop"
+    ],
+    [
+      "nave",
+      "cave",
+      "cove",
+      "come",
+      "comp",
+      "pomp",
       "poop"
     ],
     [
@@ -55,7 +73,16 @@
       "nave",
       "cave",
       "came",
-      "camp",
+      "come",
+      "comp",
+      "coop",
+      "poop"
+    ],
+    [
+      "nave",
+      "cave",
+      "came",
+      "come",
       "comp",
       "pomp",
       "poop"
@@ -72,27 +99,9 @@
     [
       "nave",
       "cave",
-      "cove",
-      "come",
+      "came",
+      "camp",
       "comp",
-      "pomp",
-      "poop"
-    ],
-    [
-      "nave",
-      "cave",
-      "cove",
-      "come",
-      "comp",
-      "coop",
-      "poop"
-    ],
-    [
-      "nave",
-      "cave",
-      "cove",
-      "come",
-      "pome",
       "pomp",
       "poop"
     ],
@@ -107,81 +116,27 @@
     ],
     [
       "nave",
-      "save",
-      "same",
-      "some",
+      "pave",
+      "pare",
+      "pore",
       "pome",
       "pomp",
       "poop"
     ],
     [
       "nave",
-      "name",
-      "came",
-      "come",
-      "comp",
-      "pomp",
+      "pave",
+      "pale",
+      "pole",
+      "poll",
+      "pool",
       "poop"
     ],
     [
       "nave",
-      "name",
-      "came",
-      "come",
-      "comp",
-      "coop",
-      "poop"
-    ],
-    [
-      "nave",
-      "name",
-      "came",
-      "come",
-      "pome",
-      "pomp",
-      "poop"
-    ],
-    [
-      "nave",
-      "name",
-      "came",
-      "camp",
-      "comp",
-      "pomp",
-      "poop"
-    ],
-    [
-      "nave",
-      "name",
-      "came",
-      "camp",
-      "comp",
-      "coop",
-      "poop"
-    ],
-    [
-      "nave",
-      "name",
-      "dame",
-      "dome",
-      "pome",
-      "pomp",
-      "poop"
-    ],
-    [
-      "nave",
-      "name",
-      "tame",
-      "tome",
-      "pome",
-      "pomp",
-      "poop"
-    ],
-    [
-      "nave",
-      "name",
-      "same",
-      "some",
+      "pave",
+      "pale",
+      "pole",
       "pome",
       "pomp",
       "poop"
@@ -197,27 +152,72 @@
     ],
     [
       "nave",
-      "pave",
-      "pale",
-      "pole",
+      "name",
+      "tame",
+      "tome",
       "pome",
       "pomp",
       "poop"
     ],
     [
       "nave",
-      "pave",
-      "pale",
-      "pole",
-      "poll",
-      "pool",
+      "name",
+      "came",
+      "come",
+      "pome",
+      "pomp",
       "poop"
     ],
     [
       "nave",
-      "pave",
-      "pare",
-      "pore",
+      "name",
+      "came",
+      "come",
+      "comp",
+      "coop",
+      "poop"
+    ],
+    [
+      "nave",
+      "name",
+      "came",
+      "come",
+      "comp",
+      "pomp",
+      "poop"
+    ],
+    [
+      "nave",
+      "name",
+      "came",
+      "camp",
+      "comp",
+      "coop",
+      "poop"
+    ],
+    [
+      "nave",
+      "name",
+      "came",
+      "camp",
+      "comp",
+      "pomp",
+      "poop"
+    ],
+    [
+      "nave",
+      "name",
+      "dame",
+      "dome",
+      "pome",
+      "pomp",
+      "poop"
+    ],
+    [
+      "nave",
+      "name",
+      "same",
+      "some",
       "pome",
       "pomp",
       "poop"
