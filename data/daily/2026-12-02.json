@@ -1,0 +1,131 @@
+{
+  "puzzle_number": 475,
+  "start_word": "zone",
+  "target": "poop",
+  "date_utc": "2026-12-02",
+  "active_from_utc": "2026-12-02T08:00:00+00:00",
+  "active_until_utc": "2026-12-03T08:00:00+00:00",
+  "generated_at": "2026-12-02T08:05:22+00:00",
+  "distance": 5,
+  "shortest_path_count": 13,
+  "hints": {
+    "1_steps": "The shortest ladder takes 5 step(s).",
+    "2_position": "Your first move changes letter #1 (Z).",
+    "3_letter_change": "Position 1: Z -> B.",
+    "4_first_word": "The first word is BONE (ZONE -> BONE)."
+  },
+  "revealed_path": [
+    "zone",
+    "bone",
+    "bonk",
+    "book",
+    "boop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "zone",
+      "cone",
+      "cons",
+      "coos",
+      "coop",
+      "poop"
+    ],
+    [
+      "zone",
+      "cone",
+      "conk",
+      "cook",
+      "coop",
+      "poop"
+    ],
+    [
+      "zone",
+      "cone",
+      "come",
+      "pome",
+      "pomp",
+      "poop"
+    ],
+    [
+      "zone",
+      "cone",
+      "come",
+      "comp",
+      "pomp",
+      "poop"
+    ],
+    [
+      "zone",
+      "cone",
+      "come",
+      "comp",
+      "coop",
+      "poop"
+    ],
+    [
+      "zone",
+      "done",
+      "dome",
+      "pome",
+      "pomp",
+      "poop"
+    ],
+    [
+      "zone",
+      "zonk",
+      "honk",
+      "hook",
+      "hoop",
+      "poop"
+    ],
+    [
+      "zone",
+      "zonk",
+      "conk",
+      "cook",
+      "coop",
+      "poop"
+    ],
+    [
+      "zone",
+      "zonk",
+      "bonk",
+      "book",
+      "boop",
+      "poop"
+    ],
+    [
+      "zone",
+      "bone",
+      "bonk",
+      "book",
+      "boop",
+      "poop"
+    ],
+    [
+      "zone",
+      "hone",
+      "honk",
+      "hook",
+      "hoop",
+      "poop"
+    ],
+    [
+      "zone",
+      "hone",
+      "home",
+      "pome",
+      "pomp",
+      "poop"
+    ],
+    [
+      "zone",
+      "tone",
+      "tome",
+      "pome",
+      "pomp",
+      "poop"
+    ]
+  ]
+}
