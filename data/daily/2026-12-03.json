@@ -1,0 +1,35 @@
+{
+  "puzzle_number": 476,
+  "start_word": "whew",
+  "target": "poop",
+  "date_utc": "2026-12-03",
+  "active_from_utc": "2026-12-03T08:00:00+00:00",
+  "active_until_utc": "2026-12-04T08:00:00+00:00",
+  "generated_at": "2026-12-03T08:05:23+00:00",
+  "distance": 5,
+  "shortest_path_count": 1,
+  "hints": {
+    "1_steps": "The shortest ladder takes 5 step(s).",
+    "2_position": "Your first move changes letter #1 (W).",
+    "3_letter_change": "Position 1: W -> C.",
+    "4_first_word": "The first word is CHEW (WHEW -> CHEW)."
+  },
+  "revealed_path": [
+    "whew",
+    "chew",
+    "chow",
+    "chop",
+    "coop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "whew",
+      "chew",
+      "chow",
+      "chop",
+      "coop",
+      "poop"
+    ]
+  ]
+}
