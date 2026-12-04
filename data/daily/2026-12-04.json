@@ -1,0 +1,154 @@
+{
+  "puzzle_number": 477,
+  "start_word": "shun",
+  "target": "poop",
+  "date_utc": "2026-12-04",
+  "active_from_utc": "2026-12-04T08:00:00+00:00",
+  "active_until_utc": "2026-12-05T08:00:00+00:00",
+  "generated_at": "2026-12-04T08:05:23+00:00",
+  "distance": 6,
+  "shortest_path_count": 14,
+  "hints": {
+    "1_steps": "The shortest ladder takes 6 step(s).",
+    "2_position": "Your first move changes letter #4 (N).",
+    "3_letter_change": "Position 4: N -> T.",
+    "4_first_word": "The first word is SHUT (SHUN -> SHUT)."
+  },
+  "revealed_path": [
+    "shun",
+    "shut",
+    "shot",
+    "soot",
+    "boot",
+    "boop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "shun",
+      "shut",
+      "shot",
+      "slot",
+      "plot",
+      "plop",
+      "poop"
+    ],
+    [
+      "shun",
+      "shut",
+      "shot",
+      "slot",
+      "slop",
+      "plop",
+      "poop"
+    ],
+    [
+      "shun",
+      "shut",
+      "shot",
+      "soot",
+      "boot",
+      "boop",
+      "poop"
+    ],
+    [
+      "shun",
+      "shut",
+      "shot",
+      "soot",
+      "coot",
+      "coop",
+      "poop"
+    ],
+    [
+      "shun",
+      "shut",
+      "shot",
+      "soot",
+      "hoot",
+      "hoop",
+      "poop"
+    ],
+    [
+      "shun",
+      "shut",
+      "shot",
+      "soot",
+      "loot",
+      "loop",
+      "poop"
+    ],
+    [
+      "shun",
+      "shut",
+      "shot",
+      "shop",
+      "slop",
+      "plop",
+      "poop"
+    ],
+    [
+      "shun",
+      "shut",
+      "shot",
+      "shop",
+      "chop",
+      "coop",
+      "poop"
+    ],
+    [
+      "shun",
+      "spun",
+      "spur",
+      "sour",
+      "pour",
+      "poor",
+      "poop"
+    ],
+    [
+      "shun",
+      "shin",
+      "chin",
+      "chip",
+      "chop",
+      "coop",
+      "poop"
+    ],
+    [
+      "shun",
+      "shin",
+      "ship",
+      "slip",
+      "slop",
+      "plop",
+      "poop"
+    ],
+    [
+      "shun",
+      "shin",
+      "ship",
+      "chip",
+      "chop",
+      "coop",
+      "poop"
+    ],
+    [
+      "shun",
+      "shin",
+      "ship",
+      "shop",
+      "slop",
+      "plop",
+      "poop"
+    ],
+    [
+      "shun",
+      "shin",
+      "ship",
+      "shop",
+      "chop",
+      "coop",
+      "poop"
+    ]
+  ]
+}
