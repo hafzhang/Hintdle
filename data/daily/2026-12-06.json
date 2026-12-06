@@ -5,7 +5,7 @@
   "date_utc": "2026-12-06",
   "active_from_utc": "2026-12-06T08:00:00+00:00",
   "active_until_utc": "2026-12-07T08:00:00+00:00",
-  "generated_at": "2026-12-06T08:05:24+00:00",
+  "generated_at": "2026-12-06T17:04:02+00:00",
   "distance": 7,
   "shortest_path_count": 22,
   "hints": {
@@ -28,7 +28,67 @@
     [
       "navy",
       "nave",
-      "name",
+      "nape",
+      "nope",
+      "pope",
+      "pome",
+      "pomp",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "cave",
+      "cove",
+      "come",
+      "comp",
+      "coop",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "cave",
+      "cove",
+      "come",
+      "comp",
+      "pomp",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "cave",
+      "cove",
+      "come",
+      "pome",
+      "pomp",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "cave",
+      "came",
+      "come",
+      "comp",
+      "coop",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "cave",
+      "came",
+      "come",
+      "comp",
+      "pomp",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "cave",
       "came",
       "come",
       "pome",
@@ -38,10 +98,70 @@
     [
       "navy",
       "nave",
-      "name",
+      "cave",
       "came",
-      "come",
+      "camp",
       "comp",
+      "coop",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "cave",
+      "came",
+      "camp",
+      "comp",
+      "pomp",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "pave",
+      "pale",
+      "pall",
+      "poll",
+      "pool",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "pave",
+      "pale",
+      "pole",
+      "poll",
+      "pool",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "pave",
+      "pale",
+      "pole",
+      "pome",
+      "pomp",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "pave",
+      "pare",
+      "pore",
+      "pome",
+      "pomp",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "save",
+      "same",
+      "some",
+      "pome",
       "pomp",
       "poop"
     ],
@@ -60,8 +180,18 @@
       "nave",
       "name",
       "came",
-      "camp",
+      "come",
       "comp",
+      "pomp",
+      "poop"
+    ],
+    [
+      "navy",
+      "nave",
+      "name",
+      "came",
+      "come",
+      "pome",
       "pomp",
       "poop"
     ],
@@ -79,9 +209,9 @@
       "navy",
       "nave",
       "name",
-      "dame",
-      "dome",
-      "pome",
+      "came",
+      "camp",
+      "comp",
       "pomp",
       "poop"
     ],
@@ -108,139 +238,9 @@
     [
       "navy",
       "nave",
-      "pave",
-      "pale",
-      "pole",
-      "poll",
-      "pool",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "pave",
-      "pale",
-      "pole",
-      "pome",
-      "pomp",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "pave",
-      "pale",
-      "pall",
-      "poll",
-      "pool",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "pave",
-      "pare",
-      "pore",
-      "pome",
-      "pomp",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "cave",
-      "cove",
-      "come",
-      "pome",
-      "pomp",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "cave",
-      "cove",
-      "come",
-      "comp",
-      "pomp",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "cave",
-      "cove",
-      "come",
-      "comp",
-      "coop",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "cave",
-      "came",
-      "come",
-      "pome",
-      "pomp",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "cave",
-      "came",
-      "come",
-      "comp",
-      "pomp",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "cave",
-      "came",
-      "come",
-      "comp",
-      "coop",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "cave",
-      "came",
-      "camp",
-      "comp",
-      "pomp",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "cave",
-      "came",
-      "camp",
-      "comp",
-      "coop",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "save",
-      "same",
-      "some",
-      "pome",
-      "pomp",
-      "poop"
-    ],
-    [
-      "navy",
-      "nave",
-      "nape",
-      "nope",
-      "pope",
+      "name",
+      "dame",
+      "dome",
       "pome",
       "pomp",
       "poop"
