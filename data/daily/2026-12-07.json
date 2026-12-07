@@ -1,0 +1,35 @@
+{
+  "puzzle_number": 480,
+  "start_word": "yarn",
+  "target": "poop",
+  "date_utc": "2026-12-07",
+  "active_from_utc": "2026-12-07T08:00:00+00:00",
+  "active_until_utc": "2026-12-08T08:00:00+00:00",
+  "generated_at": "2026-12-07T08:05:21+00:00",
+  "distance": 5,
+  "shortest_path_count": 1,
+  "hints": {
+    "1_steps": "The shortest ladder takes 5 step(s).",
+    "2_position": "Your first move changes letter #1 (Y).",
+    "3_letter_change": "Position 1: Y -> B.",
+    "4_first_word": "The first word is BARN (YARN -> BARN)."
+  },
+  "revealed_path": [
+    "yarn",
+    "barn",
+    "born",
+    "boon",
+    "boop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "yarn",
+      "barn",
+      "born",
+      "boon",
+      "boop",
+      "poop"
+    ]
+  ]
+}
