@@ -1,0 +1,91 @@
+{
+  "puzzle_number": 481,
+  "start_word": "shut",
+  "target": "poop",
+  "date_utc": "2026-12-08",
+  "active_from_utc": "2026-12-08T08:00:00+00:00",
+  "active_until_utc": "2026-12-09T08:00:00+00:00",
+  "generated_at": "2026-12-08T08:05:28+00:00",
+  "distance": 5,
+  "shortest_path_count": 8,
+  "hints": {
+    "1_steps": "The shortest ladder takes 5 step(s).",
+    "2_position": "Your first move changes letter #3 (U).",
+    "3_letter_change": "Position 3: U -> O.",
+    "4_first_word": "The first word is SHOT (SHUT -> SHOT)."
+  },
+  "revealed_path": [
+    "shut",
+    "shot",
+    "soot",
+    "boot",
+    "boop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "shut",
+      "shot",
+      "slot",
+      "slop",
+      "plop",
+      "poop"
+    ],
+    [
+      "shut",
+      "shot",
+      "slot",
+      "plot",
+      "plop",
+      "poop"
+    ],
+    [
+      "shut",
+      "shot",
+      "shop",
+      "chop",
+      "coop",
+      "poop"
+    ],
+    [
+      "shut",
+      "shot",
+      "shop",
+      "slop",
+      "plop",
+      "poop"
+    ],
+    [
+      "shut",
+      "shot",
+      "soot",
+      "coot",
+      "coop",
+      "poop"
+    ],
+    [
+      "shut",
+      "shot",
+      "soot",
+      "boot",
+      "boop",
+      "poop"
+    ],
+    [
+      "shut",
+      "shot",
+      "soot",
+      "hoot",
+      "hoop",
+      "poop"
+    ],
+    [
+      "shut",
+      "shot",
+      "soot",
+      "loot",
+      "loop",
+      "poop"
+    ]
+  ]
+}
