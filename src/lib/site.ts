@@ -1,6 +1,6 @@
 // Site-wide constants and URL helpers.
 export const SITE = {
-  url: 'https://hintdle.com',
+  url: 'https://www.hintdle.app',
   name: 'Hintdle',
   tagline: 'Every rung of the ladder, one screen away.',
   target: 'poop',

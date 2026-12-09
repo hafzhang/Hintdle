@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 // hintdle — static export, deployed to Cloudflare Pages.
 // Data build (data/processed + data/daily) is the single source of truth; pages only read it.
 export default defineConfig({
-  site: 'https://hintdle.com',
+  site: 'https://www.hintdle.app',
   output: 'static',
   trailingSlash: 'always',
   build: {

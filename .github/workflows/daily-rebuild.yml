@@ -34,7 +34,7 @@ jobs:
         run: |
           if [ -n "$(git status --porcelain -- data/processed data/daily)" ]; then
             git config user.name "hintdle-bot"
-            git config user.email "bot@hintdle.com"
+            git config user.email "bot@hintdle.app"
             git add data/processed data/daily
             git commit -m "data: daily sync $(date -u +%F)"
             git push

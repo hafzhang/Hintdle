@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Search engines: the full page index is in the sitemap.
-Sitemap: https://hintdle.com/sitemap-index.xml
+Sitemap: https://www.hintdle.app/sitemap-index.xml
