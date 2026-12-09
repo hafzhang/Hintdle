@@ -13,8 +13,8 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      // /archive/page/N/ carries noindex, so it must stay out of the sitemap too.
-      filter: (page) => !page.includes('/404') && !page.includes('/archive/page/'),
+      // /archive/page/N/ and /from/* carry noindex, so they must stay out of the sitemap too.
+      filter: (page) => !page.includes('/404') && !page.includes('/archive/page/') && !page.includes('/from/'),
     }),
   ],
 });

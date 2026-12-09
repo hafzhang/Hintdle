@@ -65,7 +65,7 @@ const jsonLd = [
   faqLd(faqs),
 ];
 ---
-<Base title={title} description={description} path={`/from/${word}/`} jsonLd={jsonLd}>
+<Base title={title} description={description} path={`/from/${word}/`} jsonLd={jsonLd} noindex={true}>
   <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Word index', path: '/from/' }, { name: `${upper(word)} → POOP` }]} />
 
   <h1>{upper(word)} to POOP in {sol.distance} steps</h1>

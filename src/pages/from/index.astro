@@ -23,7 +23,7 @@ const jsonLd = [
   breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Word index', path: '/from/' }]),
 ];
 ---
-<Base title={title} description={description} path="/from/" jsonLd={jsonLd}>
+<Base title={title} description={description} path="/from/" jsonLd={jsonLd} noindex={true}>
   <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Word index' }]} />
 
   <h1>Word index</h1>

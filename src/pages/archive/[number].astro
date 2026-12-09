@@ -5,7 +5,9 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import LadderPath from '../../components/LadderPath.astro';
 import FaqList from '../../components/FaqList.astro';
 import { link, upper, steps } from '../../lib/site';
-import { solveWord, difficultyOf } from '../../lib/graph';
+import {
+  solveWord, ladderSteps, neighbours, sameDistancePeers, difficultyOf,
+} from '../../lib/graph';
 import { getSequence, fmtDate, isoDate, todayPuzzle } from '../../lib/daily';
 import { releasedPuzzles } from '../../lib/archive';
 import { breadcrumbLd, faqLd } from '../../lib/seo';
@@ -18,11 +20,24 @@ const { puzzle } = Astro.props as { puzzle: ReturnType<typeof getSequence>[numbe
 const latest = todayPuzzle();
 const hasNext = latest ? puzzle.n + 1 <= latest.n : false;
 const sol = solveWord(puzzle.word, 8);
+const stepList = ladderSteps(puzzle.word);
 const firstTo = sol.best[1];
 const changedPos = [...puzzle.word].findIndex((c, i) => c !== firstTo[i]);
+const diff = difficultyOf(puzzle.distance);
+
+// Neighbours of the starting word — show distance to POOP for each.
+const near = neighbours(puzzle.word, 10);
+// Other released puzzles at the same difficulty level, excluding this one.
+const sameDiffPuzzles = releasedPuzzles()
+  .filter((p) => p.distance === puzzle.distance && p.n !== puzzle.n)
+  .slice(-6);
+// Same-distance words from the full graph (may include unreleased puzzles).
+const peersFromGraph = sameDistancePeers(puzzle.word, 6);
+// Build a quick lookup for which released puzzle uses which starting word.
+const wordToPuzzle = new Map(releasedPuzzles().map((p) => [p.word, p]));
 
 const title = `Poople Answer #${puzzle.n} — ${upper(puzzle.word)} to POOP in ${puzzle.distance} Steps`;
-const description = `The Poople answer for ${isoDate(puzzle.startUtc)}: puzzle #${puzzle.n} started on ${upper(puzzle.word)} and takes ${puzzle.distance} steps to POOP (${difficultyOf(puzzle.distance)}). Full ladder and every equal-length alternative.`;
+const description = `The Poople answer for ${isoDate(puzzle.startUtc)}: puzzle #${puzzle.n} started on ${upper(puzzle.word)} and takes ${puzzle.distance} steps to POOP (${diff}). Full ladder, every equal-length alternative, step-by-step optimal moves, and why the distance cannot be shorter.`;
 
 const faqs = [
   {
@@ -34,6 +49,14 @@ const faqs = [
     a: sol.pathCount === 1
       ? `Exactly one. Every other route from ${upper(puzzle.word)} to POOP is longer than ${puzzle.distance} steps.`
       : `${sol.pathCount} shortest ladders, all ${puzzle.distance} steps long. They are listed on this page.`,
+  },
+  {
+    q: `Is ${upper(puzzle.word)} an Easy, Medium, or Hard puzzle?`,
+    a: `Puzzle #${puzzle.n} is classified as ${diff}. Easy puzzles are 1–3 steps, Medium are 4–6 steps, and Hard are 7 or more steps. ${upper(puzzle.word)} sits at exactly ${puzzle.distance} steps, squarely in the ${diff} band.`,
+  },
+  {
+    q: `Why can't ${upper(puzzle.word)} reach POOP faster than ${steps(puzzle.distance)}?`,
+    a: `Because distance cannot be cheated: each move changes one letter, and a word can only get one step closer to POOP at a time. Every legal neighbour of ${upper(puzzle.word)} is at distance ${puzzle.distance - 1}, ${puzzle.distance} or ${puzzle.distance + 1} — never lower. To arrive in fewer than ${puzzle.distance} moves you would need a neighbour closer than ${puzzle.distance - 1}, and none exists. This is not a guess — it comes from running a breadth-first search from POOP across all 2,398 playable words.`,
   },
 ];
 const jsonLd = [
@@ -49,21 +72,87 @@ const jsonLd = [
   <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Archive', path: '/archive/' }, { name: `#${puzzle.n}` }]} />
 
   <h1>Puzzle #{puzzle.n}: {upper(puzzle.word)} to POOP in {puzzle.distance} steps</h1>
-  <p class="lede">Live from {fmtDate(puzzle.startUtc)} at 08:00 UTC.</p>
+  <p class="lede">
+    Live from {fmtDate(puzzle.startUtc)} at 08:00 UTC. {upper(puzzle.word)} is a <strong>{diff.toLowerCase()}</strong> puzzle —
+    exactly {steps(puzzle.distance)} one-letter moves from POOP, with
+    {sol.pathCount === 1 ? 'a single optimal solution' : `${sol.pathCount} equally short solutions`}.
+    Everything below is computed from the verified 2,398-word ladder graph, so the step count is the real minimum.
+  </p>
 
   <section class="card answer-card">
     <div class="answer-meta">
       <span class="pill strong">{steps(puzzle.distance)}</span>
-      <span class={`pill diff ${difficultyOf(puzzle.distance)}`}>{difficultyOf(puzzle.distance)}</span>
+      <span class={`pill diff ${diff}`}>{diff}</span>
       <span class="pill">Start {upper(puzzle.word)}</span>
       <span class="pill">{sol.pathCount} shortest path{sol.pathCount === 1 ? '' : 's'}</span>
     </div>
     <LadderPath path={sol.best} linked={true} />
   </section>
 
+  <h2>Why {upper(puzzle.word)} takes {steps(puzzle.distance)}</h2>
+  <p>
+    The shortest route changes position {changedPos + 1} — the letter “{puzzle.word[changedPos].toUpperCase()}” — to
+    “{firstTo[changedPos].toUpperCase()}” on the very first move, landing on {upper(firstTo)}. From there the
+    ladder continues {sol.best.slice(1).map(upper).join(' → ')}. Each link differs from the one before it by
+    one letter, and there is no way to reach POOP from {upper(puzzle.word)} in fewer than
+    {puzzle.distance} moves — the step count is the true minimum, not just one valid answer.
+  </p>
+  <p>
+    Distance is what makes this mechanical rather than guesswork. Every four-letter word in the graph has a
+    fixed distance to POOP, and swapping one letter changes that distance by at most one. So there are only
+    three kinds of move at any rung: one that shortens (distance − 1), one that keeps you level (distance),
+    and one that sets you back (distance + 1). An optimal ladder is simply a chain of “shortening” moves,
+    which is why {upper(puzzle.word)} has exactly {puzzle.distance} of them and {sol.pathCount === 1 ? 'only one arrangement' : `${sol.pathCount} valid arrangements`}.
+  </p>
+
+  <h2>Step by step: why each move is the fastest</h2>
+  <p>
+    At every rung the rule is the same — change one letter to another real word, and only step onto a word
+    that is one notch closer to POOP. The table below shows, for each rung of the shortest ladder, which
+    moves actually shorten the distance and which legal-looking moves quietly cost you a step.
+  </p>
+  <table>
+    <thead>
+      <tr><th>Step</th><th>From</th><th>Moves that shorten the ladder</th><th>Moves that don't</th></tr>
+    </thead>
+    <tbody>
+      {stepList.map((s, i) => (
+        <tr>
+          <td>{i + 1}</td>
+          <td class="mono">{upper(s.from)}</td>
+          <td>
+            {s.options.map((o, j) => (
+              <>
+                {j > 0 && ', '}
+                <strong class="mono">{upper(o.word)}</strong>
+                <span class="muted"> ({o.distance} left)</span>
+              </>
+            ))}
+          </td>
+          <td>
+            {s.nonProgress.length === 0
+              ? <span class="muted">—</span>
+              : s.nonProgress.map((o, j) => (
+                  <>
+                    {j > 0 && ', '}
+                    <span class="mono">{upper(o.word)}</span>
+                    <span class="muted"> ({o.distance} left)</span>
+                  </>
+                ))}
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  <p class="muted">
+    A move is only part of an optimal ladder if it reduces the remaining distance by exactly one. Words in
+    the last column are still legal moves — they just leave you the same distance away or further, so they
+    add a step without bringing POOP any closer.
+  </p>
+
   {sol.pathCount > 1 && (
     <section class="card">
-      <h2 style="margin-top:0">All shortest ladders</h2>
+      <h2 style="margin-top:0">All shortest ladders from {upper(puzzle.word)}</h2>
       <table>
         <thead><tr><th>#</th><th>Ladder</th></tr></thead>
         <tbody>
@@ -75,21 +164,65 @@ const jsonLd = [
     </section>
   )}
 
-  <h2>Why {upper(puzzle.word)} takes {steps(puzzle.distance)}</h2>
-  <p>
-    The shortest route changes {puzzle.word[changedPos].toUpperCase()} to
-    {firstTo[changedPos].toUpperCase()} on the very first move, landing on {upper(firstTo)}. From there the
-    ladder continues {sol.best.slice(1).map(upper).join(' → ')}. Each link differs from the one before it by
-    one letter, and there is no way to reach POOP from {upper(puzzle.word)} in fewer than
-    {puzzle.distance} moves — the step count is the true minimum, not just one valid answer.
-  </p>
+  <section class="card">
+    <h2 style="margin-top:0">Words one letter from {upper(puzzle.word)}</h2>
+    {near.length ? (
+      <>
+        <p style="margin:0 0 12px">
+          These are the legal neighbours of {upper(puzzle.word)} — each differs by a single letter — with their
+          remaining distance to POOP. Click one to see if it has been its own puzzle:
+        </p>
+        <ul class="linklist">
+          {near.map((n) => {
+            const puzzle = wordToPuzzle.get(n);
+            const href = puzzle ? link(`/archive/${puzzle.n}/`) : link(`/solver/?from=${n}`);
+            const label = puzzle
+              ? `${upper(n)} — puzzle #${puzzle.n} (${puzzle.distance} steps)`
+              : `${upper(n)} (${solveWord(n, 1).distance} steps)`;
+            return <li><a href={href}>{label}</a></li>;
+          })}
+        </ul>
+      </>
+    ) : (
+      <p style="margin:0">No comparable words listed.</p>
+    )}
+  </section>
+
+  {sameDiffPuzzles.length > 0 && (
+    <section class="card">
+      <h2 style="margin-top:0">Other {puzzle.distance}-step puzzles ({diff})</h2>
+      <p style="margin:0 0 12px">
+        Same difficulty band — these released puzzles take exactly {steps(puzzle.distance)} to reach POOP:
+      </p>
+      <ul class="linklist">
+        {sameDiffPuzzles.map((p) => (
+          <li><a href={link(`/archive/${p.n}/`)}>#{p.n} · {upper(p.word)} ({p.distance} steps)</a></li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {peersFromGraph.length > 0 && (
+    <section class="card">
+      <h2 style="margin-top:0">Other {puzzle.distance}-step words in the graph</h2>
+      <p style="margin:0 0 12px">
+        These words sit at the same distance from POOP — try running them through the solver next:
+      </p>
+      <ul class="linklist">
+        {peersFromGraph.map((w) => {
+          const puzzle = wordToPuzzle.get(w);
+          const href = puzzle ? link(`/archive/${puzzle.n}/`) : link(`/solver/?from=${w}`);
+          return <li><a href={href}>{upper(w)}{puzzle ? ` — puzzle #${puzzle.n}` : ''}</a></li>;
+        })}
+      </ul>
+    </section>
+  )}
 
   <FaqList items={faqs} />
 
   <section class="card">
-    <h2 style="margin-top:0">Related pages</h2>
+    <h2 style="margin-top:0">Related puzzles</h2>
     <ul class="linklist">
-      <li><a href={link(`/from/${puzzle.word}/`)}>Full analysis for {upper(puzzle.word)}</a></li>
       <li><a href={link('/archive/')}>Back to the archive</a></li>
       {puzzle.n > 1 && <li><a href={link(`/archive/${puzzle.n - 1}/`)}>Previous puzzle #{puzzle.n - 1}</a></li>}
       {hasNext && <li><a href={link(`/archive/${puzzle.n + 1}/`)}>Next puzzle #{puzzle.n + 1}</a></li>}
