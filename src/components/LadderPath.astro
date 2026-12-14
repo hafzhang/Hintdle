@@ -14,7 +14,7 @@ const { path: ladder, linked = false } = Astro.props;
     <>
       {i > 0 && <span class="arrow" aria-hidden="true">→</span>}
       {linked && word !== TARGET ? (
-        <a class="rung" role="listitem" href={link(`/from/${word}/`)}>{upper(word)}</a>
+        <a class="rung" role="listitem" href={link(`/solver/?from=${word}`)}>{upper(word)}</a>
       ) : (
         <span
           class:list={['rung', { start: i === 0, goal: word === TARGET }]}

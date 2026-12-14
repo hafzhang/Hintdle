@@ -1,0 +1,35 @@
+{
+  "puzzle_number": 482,
+  "start_word": "dice",
+  "target": "poop",
+  "date_utc": "2026-12-09",
+  "active_from_utc": "2026-12-09T08:00:00+00:00",
+  "active_until_utc": "2026-12-10T08:00:00+00:00",
+  "generated_at": "2026-12-09T08:25:14+00:00",
+  "distance": 5,
+  "shortest_path_count": 1,
+  "hints": {
+    "1_steps": "The shortest ladder takes 5 step(s).",
+    "2_position": "Your first move changes letter #3 (C).",
+    "3_letter_change": "Position 3: C -> M.",
+    "4_first_word": "The first word is DIME (DICE -> DIME)."
+  },
+  "revealed_path": [
+    "dice",
+    "dime",
+    "dome",
+    "pome",
+    "pomp",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "dice",
+      "dime",
+      "dome",
+      "pome",
+      "pomp",
+      "poop"
+    ]
+  ]
+}
