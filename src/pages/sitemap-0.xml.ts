@@ -5,7 +5,16 @@ import { SITE } from '../lib/site';
 
 const EXCLUDE = [/^\/404\/$/, /^\/archive\/page\//, /^\/from\//];
 
+// Pages that change daily — their lastmod should be today's UTC date.
+const DAILY_PAGES = new Set(['/', '/answer-today/', '/yesterday/', '/archive/']);
+
+function todayISO() {
+  // Current UTC date in YYYY-MM-DD.
+  return new Date().toISOString().slice(0, 10);
+}
+
 function listCoreUrls() {
+  const today = todayISO();
   const core = [
     '/', '/answer-today/', '/hints/', '/solver/', '/statistics/',
     '/word-ladder-strategy/', '/how-to-play/', '/faq/', '/data-methodology/',
@@ -13,7 +22,7 @@ function listCoreUrls() {
   ];
   return core.map((path) => ({
     loc: SITE.url + path,
-    lastmod: '2026-12-14',
+    lastmod: DAILY_PAGES.has(path) ? today : '2026-12-14',
   }));
 }
 

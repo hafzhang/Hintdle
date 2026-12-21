@@ -17,12 +17,14 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const released = releasedPuzzles();
+// Match archive/index.astro: newest first.
+const newestFirst = [...released].reverse();
 const totalPages = Math.max(1, Math.ceil(released.length / PER_PAGE));
 const current = Number(Astro.params.page);
-const rows = released.slice((current - 1) * PER_PAGE, current * PER_PAGE);
+const rows = newestFirst.slice((current - 1) * PER_PAGE, current * PER_PAGE);
 
-const title = `Word Ladder Answer Archive — Page ${current}`;
-const description = `Page ${current} of the daily word ladder archive: puzzles in date order with their starting word, step count and difficulty.`;
+const title = `Poople Archive — Page ${current} (Newest First)`;
+const description = `Page ${current} of the Poople answer archive: puzzles newest first, with starting word, step count and difficulty. Page 1 has the most recent entries.`;
 const jsonLd = [
   breadcrumbLd([
     { name: 'Home', path: '/' },
@@ -34,8 +36,8 @@ const jsonLd = [
 <Base title={title} description={description} path={pagePath(current)} jsonLd={jsonLd} noindex={true}>
   <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Archive', path: '/archive/' }, { name: `Page ${current}` }]} />
 
-  <h1>Answer archive — page {current} of {totalPages}</h1>
-  <p class="lede">In date order, oldest first. Each row links to that puzzle's full ladder.</p>
+  <h1>Poople archive — page {current} of {totalPages}</h1>
+  <p class="lede">Newest first. Page 1 holds the latest puzzles; each row links to that puzzle's full analysis.</p>
 
   <section class="card">
     <table>

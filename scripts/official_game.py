@@ -70,9 +70,23 @@ def _get(url: str, timeout: int = 30, retries: int = 3) -> str:
 
 # ---------------------------------------------------------------- 解析
 
+# 官方每次重建 bundle 都会更换内嵌词表的变量名（历史: xE→WS→FS、FE→Rd→md、D0→hd→Nd），
+# 解析时按候选顺序逐一尝试，全部缺席则报「none of ... found in bundle」。
+WORD_VARS = ("xE", "WS", "FS")   # 2,398 词 + 到 POOP 的 BFS 距离
+SEQ_VARS = ("FE", "Rd", "md")    # 1,137 期每日题目序列
+FREQ_VARS = ("D0", "hd", "Nd")   # 词,频率计数（可选，用于排序展示）
+
+
 def _template(bundle: str, var: str) -> str:
     i = bundle.index(f"{var}=`") + len(f"{var}=`")
     return bundle[i:bundle.index("`", i)]
+
+
+def _first_template(bundle: str, candidates: tuple[str, ...]) -> str:
+    for var in candidates:
+        if f"{var}=`" in bundle:
+            return _template(bundle, var)
+    raise ValueError(f"none of {candidates} found in bundle")
 
 
 def _lines(raw: str) -> list[str]:
@@ -81,8 +95,8 @@ def _lines(raw: str) -> list[str]:
 
 def parse_bundle(bundle: str) -> dict:
     """返回 {words, distances, sequence, freq}。"""
-    # xE: 词,距离（距离=到 POOP 的 BFS 步数）
-    xE = _lines(_template(bundle, "xE"))
+    # 词表: word,距离（距离=到 POOP 的 BFS 步数）
+    xE = _lines(_first_template(bundle, WORD_VARS))
     words: list[str] = []
     distances: dict[str, int] = {}
     for line in xE:
@@ -93,8 +107,8 @@ def parse_bundle(bundle: str) -> dict:
         words.append(w.lower())
         distances[w.lower()] = int(d)
 
-    # FE: 每日题目序列 word,distance（第 n 行 = 题号 #n）
-    fe = _lines(_template(bundle, "FE"))
+    # 每日题目序列 word,distance（第 n 行 = 题号 #n）
+    fe = _lines(_first_template(bundle, SEQ_VARS))
     sequence: list[tuple[str, int]] = []
     for line in fe:
         line = line.rstrip("\\r").strip()
@@ -103,10 +117,10 @@ def parse_bundle(bundle: str) -> dict:
         w, _, d = line.partition(",")
         sequence.append((w.lower(), int(d)))
 
-    # D0: 词,频率计数（可选，用于排序展示）
+    # 词,频率计数（可选，用于排序展示）
     freq: dict[str, int] = {}
-    if "D0=`" in bundle:
-        for line in _lines(_template(bundle, "D0")):
+    if any(f"{v}=`" in bundle for v in FREQ_VARS):
+        for line in _lines(_first_template(bundle, FREQ_VARS)):
             line = line.rstrip("\\r").strip()
             if not line:
                 continue

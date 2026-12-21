@@ -175,7 +175,7 @@ const jsonLd = [
         <ul class="linklist">
           {near.map((n) => {
             const puzzle = wordToPuzzle.get(n);
-            const href = puzzle ? link(`/archive/${puzzle.n}/`) : link(`/solver/?from=${n}`);
+            const href = puzzle ? link(`/archive/${puzzle.n}/`) : link(`/from/${n}/`);
             const label = puzzle
               ? `${upper(n)} — puzzle #${puzzle.n} (${puzzle.distance} steps)`
               : `${upper(n)} (${solveWord(n, 1).distance} steps)`;
@@ -211,7 +211,7 @@ const jsonLd = [
       <ul class="linklist">
         {peersFromGraph.map((w) => {
           const puzzle = wordToPuzzle.get(w);
-          const href = puzzle ? link(`/archive/${puzzle.n}/`) : link(`/solver/?from=${w}`);
+          const href = puzzle ? link(`/archive/${puzzle.n}/`) : link(`/from/${w}`);
           return <li><a href={href}>{upper(w)}{puzzle ? ` — puzzle #${puzzle.n}` : ''}</a></li>;
         })}
       </ul>

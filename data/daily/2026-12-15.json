@@ -1,0 +1,43 @@
+{
+  "puzzle_number": 488,
+  "start_word": "grit",
+  "target": "poop",
+  "date_utc": "2026-12-15",
+  "active_from_utc": "2026-12-15T08:00:00+00:00",
+  "active_until_utc": "2026-12-16T08:00:00+00:00",
+  "generated_at": "2026-12-15T08:17:31+00:00",
+  "distance": 5,
+  "shortest_path_count": 2,
+  "hints": {
+    "1_steps": "The shortest ladder takes 5 step(s).",
+    "2_position": "Your first move changes letter #4 (T).",
+    "3_letter_change": "Position 4: T -> P.",
+    "4_first_word": "The first word is GRIP (GRIT -> GRIP)."
+  },
+  "revealed_path": [
+    "grit",
+    "grip",
+    "drip",
+    "drop",
+    "prop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "grit",
+      "grip",
+      "drip",
+      "drop",
+      "prop",
+      "poop"
+    ],
+    [
+      "grit",
+      "grim",
+      "prim",
+      "prom",
+      "prop",
+      "poop"
+    ]
+  ]
+}
