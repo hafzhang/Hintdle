@@ -5,7 +5,7 @@
   "date_utc": "2026-12-22",
   "active_from_utc": "2026-12-22T08:00:00+00:00",
   "active_until_utc": "2026-12-23T08:00:00+00:00",
-  "generated_at": "2026-12-22T08:05:32+00:00",
+  "generated_at": "2026-12-22T15:50:28+00:00",
   "distance": 6,
   "shortest_path_count": 4,
   "hints": {
@@ -26,11 +26,11 @@
   "all_shortest_paths": [
     [
       "kind",
-      "find",
-      "fond",
-      "food",
-      "fool",
-      "pool",
+      "bind",
+      "bond",
+      "bonk",
+      "book",
+      "boop",
       "poop"
     ],
     [
@@ -47,17 +47,17 @@
       "find",
       "fond",
       "food",
-      "hood",
-      "hoop",
+      "fool",
+      "pool",
       "poop"
     ],
     [
       "kind",
-      "bind",
-      "bond",
-      "bonk",
-      "book",
-      "boop",
+      "find",
+      "fond",
+      "food",
+      "hood",
+      "hoop",
       "poop"
     ]
   ]
