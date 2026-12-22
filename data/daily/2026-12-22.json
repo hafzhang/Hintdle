@@ -1,0 +1,64 @@
+{
+  "puzzle_number": 495,
+  "start_word": "kind",
+  "target": "poop",
+  "date_utc": "2026-12-22",
+  "active_from_utc": "2026-12-22T08:00:00+00:00",
+  "active_until_utc": "2026-12-23T08:00:00+00:00",
+  "generated_at": "2026-12-22T08:05:32+00:00",
+  "distance": 6,
+  "shortest_path_count": 4,
+  "hints": {
+    "1_steps": "The shortest ladder takes 6 step(s).",
+    "2_position": "Your first move changes letter #1 (K).",
+    "3_letter_change": "Position 1: K -> B.",
+    "4_first_word": "The first word is BIND (KIND -> BIND)."
+  },
+  "revealed_path": [
+    "kind",
+    "bind",
+    "bond",
+    "bonk",
+    "book",
+    "boop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "kind",
+      "find",
+      "fond",
+      "food",
+      "fool",
+      "pool",
+      "poop"
+    ],
+    [
+      "kind",
+      "find",
+      "fond",
+      "food",
+      "good",
+      "goop",
+      "poop"
+    ],
+    [
+      "kind",
+      "find",
+      "fond",
+      "food",
+      "hood",
+      "hoop",
+      "poop"
+    ],
+    [
+      "kind",
+      "bind",
+      "bond",
+      "bonk",
+      "book",
+      "boop",
+      "poop"
+    ]
+  ]
+}
