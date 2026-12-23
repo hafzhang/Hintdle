@@ -15,8 +15,8 @@ const latest = newestFirst.slice(0, PER_PAGE);
 const totalPages = Math.max(1, Math.ceil(released.length / PER_PAGE));
 const current = 1;
 
-const title = 'Poople Archive — Every Past Answer, Yesterday & Previous';
-const description = `Every Poople answer in one place, yesterday's included: ${released.length.toLocaleString('en-US')} past puzzles, each with its starting word, step count and full ladder. Newest first, starting from #${released[released.length - 1].n}.`;
+const title = 'Poople Archive — Previous Answers & Solutions';
+const description = `Explore the Poople archive: find previous daily answers, hints and complete word ladder solutions. ${released.length.toLocaleString('en-US')} past puzzles, newest first, each with its starting word, step count and full ladder.`;
 
 const faqs = [
   {

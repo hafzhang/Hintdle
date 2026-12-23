@@ -1,0 +1,91 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import LadderPath from '../../components/LadderPath.astro';
+import { link, upper } from '../../lib/site';
+import { getGraph, solveWord, difficultyOf } from '../../lib/graph';
+import { breadcrumbLd } from '../../lib/seo';
+
+// A curated subset — not all 2,398 words. These are the starting words that have
+// appeared as daily puzzles or shown real search demand. New words get added
+// as GSC data justifies it; we do not bulk-generate thin pages.
+const CURATED = [
+  'apes', 'opus', 'pong', 'whey', 'jugs', 'vine',
+  'pick', 'rise', 'hail', 'umph', 'poop',
+];
+
+const graph = getGraph();
+const wordSet = graph.words;
+
+const items = CURATED
+  .filter((w) => wordSet.has(w) && w !== 'poop')
+  .map((w) => {
+    const sol = solveWord(w, 1);
+    const info = wordSet.get(w)!;
+    return {
+      word: w,
+      distance: sol.distance,
+      best: sol.best,
+      pathCount: sol.pathCount,
+      diff: difficultyOf(sol.distance),
+    };
+  })
+  .sort((a, b) => a.distance - b.distance);
+
+const title = 'Word Ladder Directory — Shortest Paths from 10+ Words to POOP';
+const description = `A curated directory of word ladders from common four-letter words to POOP. Each entry shows the shortest path, step count and difficulty — real paths, pre-computed from a verified 2,398-word graph.`;
+
+const jsonLd = [
+  breadcrumbLd([
+    { name: 'Home', path: '/' },
+    { name: 'Word Ladder Directory', path: '/word-ladder/' },
+  ]),
+];
+---
+<Base title={title} description={description} path="/word-ladder/" jsonLd={jsonLd}>
+  <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Word Ladder Directory' }]} />
+
+  <h1>Word ladder directory: paths from real words to POOP</h1>
+  <p class="lede">
+    A curated set of starting words — the ones that appear in daily puzzles or show real search demand.
+    Each entry shows the shortest path, step count, number of equal-length alternatives and difficulty band.
+    New words are added as data justifies them; this page is not a bulk-generated index of all {wordSet.size.toLocaleString('en-US')} playable words.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Start word</th>
+        <th>Steps</th>
+        <th>Difficulty</th>
+        <th>Shortest path</th>
+        <th>Alternatives</th>
+      </tr>
+    </thead>
+    <tbody>
+      {items.map((it) => (
+        <tr>
+          <td><a href={link(`/from/${it.word}/`)}><strong>{upper(it.word)}</strong></a></td>
+          <td>{it.distance}</td>
+          <td><span class={`pill diff ${it.diff}`}>{it.diff}</span></td>
+          <td class="mono">{it.best.map(upper).join(' → ')}</td>
+          <td>{it.pathCount}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+
+  <section class="card">
+    <h2 style="margin-top:0">How to use this directory</h2>
+    <p style="margin:0 0 10px">
+      Click any starting word to open its full ladder page — every step-by-step optimal move, all
+      equal-length alternatives, and legal neighbours with their remaining distance. The daily
+      <a href={link('/archive/')}>archive</a> links back to these pages when a starting word has
+      its own puzzle.
+    </p>
+    <p style="margin:0">
+      If your word of interest is not listed here, use the <a href={link('/solver/')}>solver</a>
+      to compute any path from any four-letter word to POOP instantly — no account, no waiting.
+    </p>
+  </section>
+</Base>

@@ -17,8 +17,8 @@ function listCoreUrls() {
   const today = todayISO();
   const core = [
     '/', '/answer-today/', '/hints/', '/solver/', '/statistics/',
-    '/word-ladder-strategy/', '/how-to-play/', '/faq/', '/data-methodology/',
-    '/unlimited/', '/archive/', '/yesterday/',
+    '/word-ladder/', '/word-ladder-strategy/', '/how-to-play/', '/faq/',
+    '/data-methodology/', '/unlimited/', '/archive/', '/yesterday/',
   ];
   return core.map((path) => ({
     loc: SITE.url + path,
