@@ -1,0 +1,43 @@
+{
+  "puzzle_number": 498,
+  "start_word": "whit",
+  "target": "poop",
+  "date_utc": "2026-12-25",
+  "active_from_utc": "2026-12-25T08:00:00+00:00",
+  "active_until_utc": "2026-12-26T08:00:00+00:00",
+  "generated_at": "2026-12-25T08:05:28+00:00",
+  "distance": 5,
+  "shortest_path_count": 2,
+  "hints": {
+    "1_steps": "The shortest ladder takes 5 step(s).",
+    "2_position": "Your first move changes letter #1 (W).",
+    "3_letter_change": "Position 1: W -> C.",
+    "4_first_word": "The first word is CHIT (WHIT -> CHIT)."
+  },
+  "revealed_path": [
+    "whit",
+    "chit",
+    "chip",
+    "chop",
+    "coop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "whit",
+      "chit",
+      "chip",
+      "chop",
+      "coop",
+      "poop"
+    ],
+    [
+      "whit",
+      "whip",
+      "chip",
+      "chop",
+      "coop",
+      "poop"
+    ]
+  ]
+}
