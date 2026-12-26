@@ -5,7 +5,7 @@
   "date_utc": "2026-12-26",
   "active_from_utc": "2026-12-26T08:00:00+00:00",
   "active_until_utc": "2026-12-27T08:00:00+00:00",
-  "generated_at": "2026-12-26T08:05:26+00:00",
+  "generated_at": "2026-12-26T14:52:40+00:00",
   "distance": 6,
   "shortest_path_count": 19,
   "hints": {
@@ -26,18 +26,45 @@
   "all_shortest_paths": [
     [
       "kink",
-      "tink",
-      "tonk",
-      "conk",
-      "cook",
-      "coop",
+      "kick",
+      "hick",
+      "hock",
+      "hook",
+      "hoop",
+      "poop"
+    ],
+    [
+      "kink",
+      "kick",
+      "lick",
+      "lock",
+      "look",
+      "loop",
       "poop"
     ],
     [
       "kink",
       "tink",
       "tonk",
-      "took",
+      "honk",
+      "hook",
+      "hoop",
+      "poop"
+    ],
+    [
+      "kink",
+      "tink",
+      "tonk",
+      "bonk",
+      "book",
+      "boop",
+      "poop"
+    ],
+    [
+      "kink",
+      "tink",
+      "tonk",
+      "conk",
       "cook",
       "coop",
       "poop"
@@ -56,6 +83,15 @@
       "tink",
       "tonk",
       "took",
+      "cook",
+      "coop",
+      "poop"
+    ],
+    [
+      "kink",
+      "tink",
+      "tonk",
+      "took",
       "book",
       "boop",
       "poop"
@@ -76,24 +112,6 @@
       "took",
       "look",
       "loop",
-      "poop"
-    ],
-    [
-      "kink",
-      "tink",
-      "tonk",
-      "bonk",
-      "book",
-      "boop",
-      "poop"
-    ],
-    [
-      "kink",
-      "tink",
-      "tonk",
-      "honk",
-      "hook",
-      "hoop",
       "poop"
     ],
     [
@@ -109,9 +127,9 @@
       "kink",
       "mink",
       "monk",
-      "conk",
-      "cook",
-      "coop",
+      "honk",
+      "hook",
+      "hoop",
       "poop"
     ],
     [
@@ -127,24 +145,6 @@
       "kink",
       "mink",
       "monk",
-      "honk",
-      "hook",
-      "hoop",
-      "poop"
-    ],
-    [
-      "kink",
-      "mink",
-      "monk",
-      "mook",
-      "moor",
-      "poor",
-      "poop"
-    ],
-    [
-      "kink",
-      "mink",
-      "monk",
       "mook",
       "cook",
       "coop",
@@ -179,20 +179,20 @@
     ],
     [
       "kink",
-      "kick",
-      "lick",
-      "lock",
-      "look",
-      "loop",
+      "mink",
+      "monk",
+      "mook",
+      "moor",
+      "poor",
       "poop"
     ],
     [
       "kink",
-      "kick",
-      "hick",
-      "hock",
-      "hook",
-      "hoop",
+      "mink",
+      "monk",
+      "conk",
+      "cook",
+      "coop",
       "poop"
     ]
   ]
