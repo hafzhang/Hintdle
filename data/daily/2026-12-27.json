@@ -5,7 +5,7 @@
   "date_utc": "2026-12-27",
   "active_from_utc": "2026-12-27T08:00:00+00:00",
   "active_until_utc": "2026-12-28T08:00:00+00:00",
-  "generated_at": "2026-12-27T08:05:41+00:00",
+  "generated_at": "2026-12-27T15:17:23+00:00",
   "distance": 5,
   "shortest_path_count": 2,
   "hints": {
@@ -25,18 +25,18 @@
   "all_shortest_paths": [
     [
       "wild",
-      "will",
-      "pill",
-      "poll",
-      "pool",
-      "poop"
-    ],
-    [
-      "wild",
       "gild",
       "gold",
       "good",
       "goop",
+      "poop"
+    ],
+    [
+      "wild",
+      "will",
+      "pill",
+      "poll",
+      "pool",
       "poop"
     ]
   ]
