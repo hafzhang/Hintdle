@@ -1,0 +1,91 @@
+{
+  "puzzle_number": 501,
+  "start_word": "cave",
+  "target": "poop",
+  "date_utc": "2026-12-28",
+  "active_from_utc": "2026-12-28T08:00:00+00:00",
+  "active_until_utc": "2026-12-29T08:00:00+00:00",
+  "generated_at": "2026-12-28T08:05:28+00:00",
+  "distance": 5,
+  "shortest_path_count": 8,
+  "hints": {
+    "1_steps": "The shortest ladder takes 5 step(s).",
+    "2_position": "Your first move changes letter #3 (V).",
+    "3_letter_change": "Position 3: V -> M.",
+    "4_first_word": "The first word is CAME (CAVE -> CAME)."
+  },
+  "revealed_path": [
+    "cave",
+    "came",
+    "camp",
+    "comp",
+    "coop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "cave",
+      "came",
+      "come",
+      "comp",
+      "coop",
+      "poop"
+    ],
+    [
+      "cave",
+      "came",
+      "come",
+      "comp",
+      "pomp",
+      "poop"
+    ],
+    [
+      "cave",
+      "came",
+      "come",
+      "pome",
+      "pomp",
+      "poop"
+    ],
+    [
+      "cave",
+      "came",
+      "camp",
+      "comp",
+      "coop",
+      "poop"
+    ],
+    [
+      "cave",
+      "came",
+      "camp",
+      "comp",
+      "pomp",
+      "poop"
+    ],
+    [
+      "cave",
+      "cove",
+      "come",
+      "comp",
+      "coop",
+      "poop"
+    ],
+    [
+      "cave",
+      "cove",
+      "come",
+      "comp",
+      "pomp",
+      "poop"
+    ],
+    [
+      "cave",
+      "cove",
+      "come",
+      "pome",
+      "pomp",
+      "poop"
+    ]
+  ]
+}
