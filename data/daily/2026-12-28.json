@@ -5,7 +5,7 @@
   "date_utc": "2026-12-28",
   "active_from_utc": "2026-12-28T08:00:00+00:00",
   "active_until_utc": "2026-12-29T08:00:00+00:00",
-  "generated_at": "2026-12-28T08:05:28+00:00",
+  "generated_at": "2026-12-28T18:57:27+00:00",
   "distance": 5,
   "shortest_path_count": 8,
   "hints": {
@@ -25,18 +25,26 @@
   "all_shortest_paths": [
     [
       "cave",
-      "came",
+      "cove",
       "come",
-      "comp",
-      "coop",
+      "pome",
+      "pomp",
       "poop"
     ],
     [
       "cave",
-      "came",
+      "cove",
       "come",
       "comp",
       "pomp",
+      "poop"
+    ],
+    [
+      "cave",
+      "cove",
+      "come",
+      "comp",
+      "coop",
       "poop"
     ],
     [
@@ -50,7 +58,15 @@
     [
       "cave",
       "came",
-      "camp",
+      "come",
+      "comp",
+      "pomp",
+      "poop"
+    ],
+    [
+      "cave",
+      "came",
+      "come",
       "comp",
       "coop",
       "poop"
@@ -65,26 +81,10 @@
     ],
     [
       "cave",
-      "cove",
-      "come",
+      "came",
+      "camp",
       "comp",
       "coop",
-      "poop"
-    ],
-    [
-      "cave",
-      "cove",
-      "come",
-      "comp",
-      "pomp",
-      "poop"
-    ],
-    [
-      "cave",
-      "cove",
-      "come",
-      "pome",
-      "pomp",
       "poop"
     ]
   ]
