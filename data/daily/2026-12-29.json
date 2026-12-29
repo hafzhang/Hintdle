@@ -1,0 +1,37 @@
+{
+  "puzzle_number": 502,
+  "start_word": "germ",
+  "target": "poop",
+  "date_utc": "2026-12-29",
+  "active_from_utc": "2026-12-29T08:00:00+00:00",
+  "active_until_utc": "2026-12-30T08:00:00+00:00",
+  "generated_at": "2026-12-29T08:05:27+00:00",
+  "distance": 6,
+  "shortest_path_count": 1,
+  "hints": {
+    "1_steps": "The shortest ladder takes 6 step(s).",
+    "2_position": "Your first move changes letter #1 (G).",
+    "3_letter_change": "Position 1: G -> P.",
+    "4_first_word": "The first word is PERM (GERM -> PERM)."
+  },
+  "revealed_path": [
+    "germ",
+    "perm",
+    "perp",
+    "peep",
+    "prep",
+    "prop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "germ",
+      "perm",
+      "perp",
+      "peep",
+      "prep",
+      "prop",
+      "poop"
+    ]
+  ]
+}
