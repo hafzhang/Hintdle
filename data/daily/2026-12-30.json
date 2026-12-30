@@ -1,0 +1,51 @@
+{
+  "puzzle_number": 503,
+  "start_word": "dong",
+  "target": "poop",
+  "date_utc": "2026-12-30",
+  "active_from_utc": "2026-12-30T08:00:00+00:00",
+  "active_until_utc": "2026-12-31T08:00:00+00:00",
+  "generated_at": "2026-12-30T08:05:47+00:00",
+  "distance": 5,
+  "shortest_path_count": 3,
+  "hints": {
+    "1_steps": "The shortest ladder takes 5 step(s).",
+    "2_position": "Your first move changes letter #1 (D).",
+    "3_letter_change": "Position 1: D -> B.",
+    "4_first_word": "The first word is BONG (DONG -> BONG)."
+  },
+  "revealed_path": [
+    "dong",
+    "bong",
+    "bonk",
+    "book",
+    "boop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "dong",
+      "dons",
+      "cons",
+      "coos",
+      "coop",
+      "poop"
+    ],
+    [
+      "dong",
+      "done",
+      "dome",
+      "pome",
+      "pomp",
+      "poop"
+    ],
+    [
+      "dong",
+      "bong",
+      "bonk",
+      "book",
+      "boop",
+      "poop"
+    ]
+  ]
+}
