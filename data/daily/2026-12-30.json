@@ -5,7 +5,7 @@
   "date_utc": "2026-12-30",
   "active_from_utc": "2026-12-30T08:00:00+00:00",
   "active_until_utc": "2026-12-31T08:00:00+00:00",
-  "generated_at": "2026-12-30T08:05:47+00:00",
+  "generated_at": "2026-12-30T16:01:52+00:00",
   "distance": 5,
   "shortest_path_count": 3,
   "hints": {
@@ -25,14 +25,6 @@
   "all_shortest_paths": [
     [
       "dong",
-      "dons",
-      "cons",
-      "coos",
-      "coop",
-      "poop"
-    ],
-    [
-      "dong",
       "done",
       "dome",
       "pome",
@@ -45,6 +37,14 @@
       "bonk",
       "book",
       "boop",
+      "poop"
+    ],
+    [
+      "dong",
+      "dons",
+      "cons",
+      "coos",
+      "coop",
       "poop"
     ]
   ]
