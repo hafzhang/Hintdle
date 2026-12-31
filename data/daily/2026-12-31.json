@@ -5,7 +5,7 @@
   "date_utc": "2026-12-31",
   "active_from_utc": "2026-12-31T08:00:00+00:00",
   "active_until_utc": "2027-01-01T08:00:00+00:00",
-  "generated_at": "2026-12-31T08:05:42+00:00",
+  "generated_at": "2026-12-31T16:21:30+00:00",
   "distance": 6,
   "shortest_path_count": 26,
   "hints": {
@@ -26,20 +26,83 @@
   "all_shortest_paths": [
     [
       "tact",
-      "tack",
-      "hack",
-      "hock",
-      "hook",
+      "taut",
+      "tout",
+      "pout",
+      "pour",
+      "poor",
+      "poop"
+    ],
+    [
+      "tact",
+      "taut",
+      "tout",
+      "lout",
+      "loot",
+      "loop",
+      "poop"
+    ],
+    [
+      "tact",
+      "taut",
+      "tout",
+      "bout",
+      "boot",
+      "boop",
+      "poop"
+    ],
+    [
+      "tact",
+      "taut",
+      "tout",
+      "toot",
+      "tool",
+      "pool",
+      "poop"
+    ],
+    [
+      "tact",
+      "taut",
+      "tout",
+      "toot",
+      "coot",
+      "coop",
+      "poop"
+    ],
+    [
+      "tact",
+      "taut",
+      "tout",
+      "toot",
+      "loot",
+      "loop",
+      "poop"
+    ],
+    [
+      "tact",
+      "taut",
+      "tout",
+      "toot",
+      "hoot",
       "hoop",
       "poop"
     ],
     [
       "tact",
-      "tack",
-      "back",
-      "bock",
-      "book",
+      "taut",
+      "tout",
+      "toot",
+      "boot",
       "boop",
+      "poop"
+    ],
+    [
+      "tact",
+      "taut",
+      "tout",
+      "tour",
+      "pour",
+      "poor",
       "poop"
     ],
     [
@@ -49,60 +112,6 @@
       "lock",
       "look",
       "loop",
-      "poop"
-    ],
-    [
-      "tact",
-      "tack",
-      "tock",
-      "took",
-      "hook",
-      "hoop",
-      "poop"
-    ],
-    [
-      "tact",
-      "tack",
-      "tock",
-      "took",
-      "book",
-      "boop",
-      "poop"
-    ],
-    [
-      "tact",
-      "tack",
-      "tock",
-      "took",
-      "cook",
-      "coop",
-      "poop"
-    ],
-    [
-      "tact",
-      "tack",
-      "tock",
-      "took",
-      "look",
-      "loop",
-      "poop"
-    ],
-    [
-      "tact",
-      "tack",
-      "tock",
-      "took",
-      "tool",
-      "pool",
-      "poop"
-    ],
-    [
-      "tact",
-      "tack",
-      "tock",
-      "hock",
-      "hook",
-      "hoop",
       "poop"
     ],
     [
@@ -126,6 +135,60 @@
     [
       "tact",
       "tack",
+      "tock",
+      "took",
+      "tool",
+      "pool",
+      "poop"
+    ],
+    [
+      "tact",
+      "tack",
+      "tock",
+      "took",
+      "cook",
+      "coop",
+      "poop"
+    ],
+    [
+      "tact",
+      "tack",
+      "tock",
+      "took",
+      "look",
+      "loop",
+      "poop"
+    ],
+    [
+      "tact",
+      "tack",
+      "tock",
+      "took",
+      "book",
+      "boop",
+      "poop"
+    ],
+    [
+      "tact",
+      "tack",
+      "tock",
+      "took",
+      "hook",
+      "hoop",
+      "poop"
+    ],
+    [
+      "tact",
+      "tack",
+      "tock",
+      "hock",
+      "hook",
+      "hoop",
+      "poop"
+    ],
+    [
+      "tact",
+      "tack",
       "lack",
       "lock",
       "look",
@@ -134,110 +197,20 @@
     ],
     [
       "tact",
-      "taut",
-      "tout",
-      "toot",
-      "loot",
-      "loop",
-      "poop"
-    ],
-    [
-      "tact",
-      "taut",
-      "tout",
-      "toot",
-      "coot",
-      "coop",
-      "poop"
-    ],
-    [
-      "tact",
-      "taut",
-      "tout",
-      "toot",
-      "boot",
+      "tack",
+      "back",
+      "bock",
+      "book",
       "boop",
       "poop"
     ],
     [
       "tact",
-      "taut",
-      "tout",
-      "toot",
-      "tool",
-      "pool",
-      "poop"
-    ],
-    [
-      "tact",
-      "taut",
-      "tout",
-      "toot",
-      "hoot",
+      "tack",
+      "hack",
+      "hock",
+      "hook",
       "hoop",
-      "poop"
-    ],
-    [
-      "tact",
-      "taut",
-      "tout",
-      "pout",
-      "pour",
-      "poor",
-      "poop"
-    ],
-    [
-      "tact",
-      "taut",
-      "tout",
-      "tour",
-      "pour",
-      "poor",
-      "poop"
-    ],
-    [
-      "tact",
-      "taut",
-      "tout",
-      "bout",
-      "boot",
-      "boop",
-      "poop"
-    ],
-    [
-      "tact",
-      "taut",
-      "tout",
-      "lout",
-      "loot",
-      "loop",
-      "poop"
-    ],
-    [
-      "tact",
-      "tart",
-      "tort",
-      "toot",
-      "loot",
-      "loop",
-      "poop"
-    ],
-    [
-      "tact",
-      "tart",
-      "tort",
-      "toot",
-      "coot",
-      "coop",
-      "poop"
-    ],
-    [
-      "tact",
-      "tart",
-      "tort",
-      "toot",
-      "boot",
-      "boop",
       "poop"
     ],
     [
@@ -254,8 +227,35 @@
       "tart",
       "tort",
       "toot",
+      "coot",
+      "coop",
+      "poop"
+    ],
+    [
+      "tact",
+      "tart",
+      "tort",
+      "toot",
+      "loot",
+      "loop",
+      "poop"
+    ],
+    [
+      "tact",
+      "tart",
+      "tort",
+      "toot",
       "hoot",
       "hoop",
+      "poop"
+    ],
+    [
+      "tact",
+      "tart",
+      "tort",
+      "toot",
+      "boot",
+      "boop",
       "poop"
     ]
   ]
