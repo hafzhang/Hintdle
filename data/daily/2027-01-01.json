@@ -1,0 +1,51 @@
+{
+  "puzzle_number": 505,
+  "start_word": "tits",
+  "target": "poop",
+  "date_utc": "2027-01-01",
+  "active_from_utc": "2027-01-01T08:00:00+00:00",
+  "active_until_utc": "2027-01-02T08:00:00+00:00",
+  "generated_at": "2027-01-01T08:05:24+00:00",
+  "distance": 5,
+  "shortest_path_count": 3,
+  "hints": {
+    "1_steps": "The shortest ladder takes 5 step(s).",
+    "2_position": "Your first move changes letter #1 (T).",
+    "3_letter_change": "Position 1: T -> B.",
+    "4_first_word": "The first word is BITS (TITS -> BITS)."
+  },
+  "revealed_path": [
+    "tits",
+    "bits",
+    "bots",
+    "boos",
+    "boop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "tits",
+      "bits",
+      "bots",
+      "boos",
+      "boop",
+      "poop"
+    ],
+    [
+      "tits",
+      "tots",
+      "bots",
+      "boos",
+      "boop",
+      "poop"
+    ],
+    [
+      "tits",
+      "tots",
+      "cots",
+      "coos",
+      "coop",
+      "poop"
+    ]
+  ]
+}
