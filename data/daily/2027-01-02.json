@@ -5,7 +5,7 @@
   "date_utc": "2027-01-02",
   "active_from_utc": "2027-01-02T08:00:00+00:00",
   "active_until_utc": "2027-01-03T08:00:00+00:00",
-  "generated_at": "2027-01-02T08:05:24+00:00",
+  "generated_at": "2027-01-02T15:17:03+00:00",
   "distance": 6,
   "shortest_path_count": 9,
   "hints": {
@@ -27,15 +27,6 @@
     [
       "sung",
       "suns",
-      "sums",
-      "sump",
-      "pump",
-      "pomp",
-      "poop"
-    ],
-    [
-      "sung",
-      "suns",
       "sons",
       "cons",
       "coos",
@@ -44,7 +35,16 @@
     ],
     [
       "sung",
-      "sunk",
+      "suns",
+      "sums",
+      "sump",
+      "pump",
+      "pomp",
+      "poop"
+    ],
+    [
+      "sung",
+      "bung",
       "bunk",
       "bonk",
       "book",
@@ -53,11 +53,11 @@
     ],
     [
       "sung",
-      "sunk",
-      "hunk",
-      "honk",
-      "hook",
-      "hoop",
+      "bung",
+      "bong",
+      "bonk",
+      "book",
+      "boop",
       "poop"
     ],
     [
@@ -71,6 +71,24 @@
     ],
     [
       "sung",
+      "sunk",
+      "bunk",
+      "bonk",
+      "book",
+      "boop",
+      "poop"
+    ],
+    [
+      "sung",
+      "sunk",
+      "hunk",
+      "honk",
+      "hook",
+      "hoop",
+      "poop"
+    ],
+    [
+      "sung",
       "song",
       "sons",
       "cons",
@@ -81,24 +99,6 @@
     [
       "sung",
       "song",
-      "bong",
-      "bonk",
-      "book",
-      "boop",
-      "poop"
-    ],
-    [
-      "sung",
-      "bung",
-      "bunk",
-      "bonk",
-      "book",
-      "boop",
-      "poop"
-    ],
-    [
-      "sung",
-      "bung",
       "bong",
       "bonk",
       "book",
