@@ -1,0 +1,109 @@
+{
+  "puzzle_number": 506,
+  "start_word": "sung",
+  "target": "poop",
+  "date_utc": "2027-01-02",
+  "active_from_utc": "2027-01-02T08:00:00+00:00",
+  "active_until_utc": "2027-01-03T08:00:00+00:00",
+  "generated_at": "2027-01-02T08:05:24+00:00",
+  "distance": 6,
+  "shortest_path_count": 9,
+  "hints": {
+    "1_steps": "The shortest ladder takes 6 step(s).",
+    "2_position": "Your first move changes letter #1 (S).",
+    "3_letter_change": "Position 1: S -> B.",
+    "4_first_word": "The first word is BUNG (SUNG -> BUNG)."
+  },
+  "revealed_path": [
+    "sung",
+    "bung",
+    "bong",
+    "bonk",
+    "book",
+    "boop",
+    "poop"
+  ],
+  "all_shortest_paths": [
+    [
+      "sung",
+      "suns",
+      "sums",
+      "sump",
+      "pump",
+      "pomp",
+      "poop"
+    ],
+    [
+      "sung",
+      "suns",
+      "sons",
+      "cons",
+      "coos",
+      "coop",
+      "poop"
+    ],
+    [
+      "sung",
+      "sunk",
+      "bunk",
+      "bonk",
+      "book",
+      "boop",
+      "poop"
+    ],
+    [
+      "sung",
+      "sunk",
+      "hunk",
+      "honk",
+      "hook",
+      "hoop",
+      "poop"
+    ],
+    [
+      "sung",
+      "hung",
+      "hunk",
+      "honk",
+      "hook",
+      "hoop",
+      "poop"
+    ],
+    [
+      "sung",
+      "song",
+      "sons",
+      "cons",
+      "coos",
+      "coop",
+      "poop"
+    ],
+    [
+      "sung",
+      "song",
+      "bong",
+      "bonk",
+      "book",
+      "boop",
+      "poop"
+    ],
+    [
+      "sung",
+      "bung",
+      "bunk",
+      "bonk",
+      "book",
+      "boop",
+      "poop"
+    ],
+    [
+      "sung",
+      "bung",
+      "bong",
+      "bonk",
+      "book",
+      "boop",
+      "poop"
+    ]
+  ]
+}
